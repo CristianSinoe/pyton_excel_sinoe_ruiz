@@ -1,0 +1,6 @@
+[project]
+name = "hopfield-talacha"
+version = "0.1.0"
+description = "Implementación artesanal de una red de Hopfield (sin librerías numéricas)."
+readme = "README.md"
+requires-python = ">=3.8"
